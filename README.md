@@ -21,5 +21,7 @@ I’m currently expanding my knowledge in software engineering, databases, and m
 I’m always open to learning, collaborating on interesting projects, and contributing to meaningful solutions.
 
 📫 **Let’s connect and build something great together.**
+
 **Linkedin:** https://www.linkedin.com/in/robert-phalane-452541349/
+
 **My Portfolio Website:** 
